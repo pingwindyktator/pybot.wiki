@@ -66,7 +66,8 @@
 * sha512\: computes sha512 of utf-8 encoded msg  
 * whirlpool\: computes whirlpool of utf-8 encoded msg  
 #### help  
-* help \<entry\>\: give doc msg for \<entry\> command / plugin or get general help if \<entry\> is empty  
+* help \<entry\>\: get doc msg for \<entry\> command / plugin  
+* help\: get general help  
 #### debug  
 * _debug\: for debug purposed only, use during development to trigger needed actions  
 #### echo  

@@ -152,7 +152,7 @@
 #### wolfram_alpha  
 * wa \<ask\>\: ask _Wolfram|Alpha_ about \<ask\>  
 #### builtins  
-* change_config \<entry\> \<value\>\: change, save, apply bot config file and ** restart **. use `\:` to separate config nesting (eg. `a\:b\:c` means `config["a"]["b"]["c"]`)  
+* change_config \<entry\> \<value\>\: change, save, apply bot config file and ** restart **. use `:` to separate config nesting (eg. `a:b:c` means `config["a"]["b"]["c"]`)  
 * change_log_level \<file|stdout\> \<level\>\: change logging level  
 * disable_colors\: disable colorful answers  
 * disable_debug_mode\: disable debug mode  

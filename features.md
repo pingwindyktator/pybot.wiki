@@ -98,7 +98,7 @@
 * set \<entry\> \<message\>\: save \<message\> for \<entry\>  
 * unset \<entry\>\: remove \<entry\> entry  
 #### youtube  
-* yt \<ask\>\: search _youtube_ for \<ask\>, returns videos ordered by viewcount  
+* yt \<ask\>\: search _youtube_ for \<ask\>  
 #### qrcode  
 * qrcode \<text\>\: get qrcode of \<text\>  
 #### bot_operators  

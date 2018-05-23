@@ -149,6 +149,8 @@
 #### webtitle_parser\: parse URL to get webpage title  
 #### whois  
 * whois\: gets whois info  
+#### wiki  
+* wiki \<ask\>\: search _wikipedia_ about \<ask\>  
 #### wolfram_alpha  
 * wa \<ask\>\: ask _Wolfram|Alpha_ about \<ask\>  
 #### builtins  

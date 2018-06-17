@@ -148,7 +148,11 @@
 * spacex_rm_remind\: stop informing me about upcoming SpaceX launches  
 #### webtitle_parser\: parse URL to get webpage title  
 #### whois  
-* whois\: gets whois info  
+* whois\: get whois info  
+#### worldcup2018
+* wc_last\: get last 2018 FIFA World Cup matches  
+* wc_now\: get 2018 FIFA World Cup matches in play  
+* wc_next\: get upcoming 2018 FIFA World Cup matches  
 #### wiki  
 * wiki \<ask\>\: search _wikipedia_ about \<ask\>  
 #### wolfram_alpha  

@@ -91,6 +91,7 @@
 #### words_blacklist  
 * ban_word \<regex\>\: ban \<regex\>. When it appears on chat, bot will kick its sender  
 * unban_word \<regex\>\: unban \<regex\>  
+* blacklist\: get banned regexps  
 #### get  
 * get \<entry\>\: get saved message for \<entry\>  
 * get_all\: get all saved messages  

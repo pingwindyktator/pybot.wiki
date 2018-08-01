@@ -89,8 +89,8 @@
 * stalk_host \<host\>\: get all nicknames from \<host\>  
 * stalk_nick \<nickname\>\: get all known hosts of \<nickname\> user  
 #### words_blacklist  
-* ban_word \<word\>...\: ban \<word\> words. when one of them appears on chat, bot will kick its sender  
-* unban_word \<word\>...\: unban \<word\> words  
+* ban_word \<regex\>\: ban \<regex\>. When it appears on chat, bot will kick its sender  
+* unban_word \<regex\>\: unban \<regex\>  
 #### get  
 * get \<entry\>\: get saved message for \<entry\>  
 * get_all\: get all saved messages  

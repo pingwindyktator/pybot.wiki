@@ -107,7 +107,7 @@
 * ops\: get bot operators  
 * rm_op \<nickname\>\: remove bot operator  
 #### connection_remote_manager  
-* cycle the channel  
+* cycle\: cycle the channel  
 * die\: kill pybot  
 #### random  
 * random \<min\> \<max\>\: fetch random number in [min, max] from _random.org_  

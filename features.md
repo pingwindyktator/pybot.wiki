@@ -1,3 +1,5 @@
+#### air_condition  
+* air \<city\>: get air conditions in \<city\> from _gios.gov.pl_  
 #### as_other_user  
 * as_other_user \<username\> \<message\>\: emulate sending \<message\> as \<username\>, requires \<username\> to be online  
 #### book  

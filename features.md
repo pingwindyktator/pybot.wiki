@@ -4,6 +4,10 @@
 * as_other_user \<username\> \<message\>\: emulate sending \<message\> as \<username\>, requires \<username\> to be online  
 #### book  
 * book\: get book info from _goodreads.com_  
+#### beer  
+* beer \<nickname\>\: give \<nickname\> a beer  
+* beer_get \<nickname\>\: get beers owned \<nickname\>  
+* beer_reset \<nickname\>\: reset owned beers  
 #### ignore  
 * ignore \<nickname\>\: ignore user's messages  
 * ignore_for \<nickname\> \<time\>\: ignore user's messages for \<time\> time. \<time\> should be `%H %M`  (eg.  `1h 42m`)  

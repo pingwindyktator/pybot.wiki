@@ -8,6 +8,7 @@
 * beer \<nickname\>\: give \<nickname\> a beer  
 * beer_get \<nickname\>\: get beers owned \<nickname\>  
 * beer_reset \<nickname\>\: reset owned beers  
+* beer_rm \<nickname\>\: take \<nickname\> a beer  
 #### ignore  
 * ignore \<nickname\>\: ignore user's messages  
 * ignore_for \<nickname\> \<time\>\: ignore user's messages for \<time\> time. \<time\> should be `%H %M`  (eg.  `1h 42m`)  

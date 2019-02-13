@@ -1,7 +1,7 @@
 #### air_condition  
 * air \<city\>: get air conditions in \<city\> from _gios.gov.pl_  
 #### as_other_user  
-* as_other_user \<username\> \<message\>\: emulate sending \<message\> as \<username\>, requires \<username\> to be online  
+* as_other_user \<nickname\> \<message\>\: emulate sending \<message\> as \<nickname\>, requires \<nickname\> to be online  
 #### book  
 * book\: get book info from _goodreads.com_  
 #### beer  

@@ -30,6 +30,8 @@
 * add_plh \<level\>\: add privmsg logger handler at \<level\> level. bot will send you app logs in a private message  
 * get_plhs\: get all registered privmsg logger handlers  
 * rm_plh\: remove saved privmsg logger handler  
+#### foass  
+* respond \<nickname\>\: respond to \<nickname\>  
 #### crypto_hashes  
 * adler32\: computes adler32 of utf-8 encoded msg  
 * blake2b\: computes blake2b of utf-8 encoded msg  

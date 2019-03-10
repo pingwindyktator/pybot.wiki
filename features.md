@@ -26,6 +26,8 @@
 * notifies\: get your notifies saved  
 * notify \<args\>...\: set notify for \<args\>. bot will call your nickname when one of \<args\> appears on chat. supports regular expressions  
 * rm_notify \<args\>...\: remove notify for \<args\>  
+#### niedziela  
+* niedziela\: answers whether trading is disallowed next Sunday in Poland  
 #### privmsg_logger_handler  
 * add_plh \<level\>\: add privmsg logger handler at \<level\> level. bot will send you app logs in a private message  
 * get_plhs\: get all registered privmsg logger handlers  

@@ -5,10 +5,11 @@
 #### book  
 * book\: get book info from _goodreads.com_  
 #### beer  
-* beer \<nickname\>\: give \<nickname\> a beer  
+* beer \<nickname\> \<reason\>\: give \<nickname\> a beer because of \<reason\>  
 * beer_get \<nickname\>\: get beers owned \<nickname\>  
+* beers_get \<nickname\>\: get beers owned \<nickname\>  
 * beer_reset \<nickname\>\: reset owned beers  
-* beer_rm \<nickname\>\: take \<nickname\> a beer  
+* beer_drunk \<nickname\>\: use when you drunk a beer put by \<nickname\>  
 #### ignore  
 * ignore \<nickname\>\: ignore user's messages  
 * ignore_for \<nickname\> \<time\>\: ignore user's messages for \<time\> time. \<time\> should be `%H %M`  (eg.  `1h 42m`)  

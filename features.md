@@ -4,6 +4,13 @@
 * as_other_user \<nickname\> \<message\>\: emulate sending \<message\> as \<nickname\>, requires \<nickname\> to be online  
 #### book  
 * book\: get book info from _goodreads.com_  
+#### dogetip
+* doge_register\: register an account to use this plugin, you will need to provide a PIN on privmsg after that  
+* doge_addr\: get your DOGECOIN address  
+* doge_balance\: get your DOGECOIN balance  
+* doge_forget_hostnames\: forget all trusted hostnames, including current one  
+* doge_tip \<nickname\> \<amount\>: tip \<nickname\> with \<amount\>Ð, both you and <nickname> have to be registered; tx fee is 1Ð  
+* tip \<nickname\> \<amount\>: tip \<nickname\> with \<amount\>Ð, both you and <nickname> have to be registered; tx fee is 1Ð  
 #### beer  
 * beer \<nickname\> \<reason\>\: give \<nickname\> a beer because of \<reason\>  
 * beer_get \<nickname\>\: get beers owned \<nickname\>  
